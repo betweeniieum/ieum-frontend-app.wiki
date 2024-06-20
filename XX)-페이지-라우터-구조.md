@@ -11,7 +11,10 @@
     - Path : `/`
   - 스피커 상세 페이지 : 
     - 인증 : 불필요
-    - Path : `/post/${uniqId}`
+    - Path : `/post/${postId}`
   - 스피커 참가 등록 페이지 : 
     - 인증 : 필요
-    - Path : `/post/join/${uniqId}`
+    - Path : `/post/join/${postId}`
+  - 스피커/리스너 마이 페이지
+    - 인증 : 필요
+    - Path : `/my/${accountId}`
